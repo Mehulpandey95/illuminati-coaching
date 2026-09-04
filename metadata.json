@@ -1,0 +1,6 @@
+{
+  "name": "Illuminati Coaching Classes (ICC)",
+  "description": "Premier Academic Institute in Bhopal for IIT-JEE, NEET, CUET, CLAT, NDA, and School Board excellence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

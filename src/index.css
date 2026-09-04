@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f9f9ff;
+  --color-surface-dim: #ccdaf8;
+  --color-surface-bright: #f9f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f3ff;
+  --color-surface-container: #e8eeff;
+  --color-surface-container-high: #dfe8ff;
+  --color-surface-container-highest: #d6e3ff;
+  --color-on-surface: #0d1c32;
+  --color-on-surface-variant: #45474d;
+  --color-inverse-surface: #233148;
+  --color-inverse-on-surface: #ecf0ff;
+  --color-outline: #75777d;
+  --color-outline-variant: #c5c6cd;
+  --color-surface-tint: #535f75;
+
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #101c2f;
+  --color-on-primary-container: #79849c;
+  --color-inverse-primary: #bbc7e1;
+  --color-primary-fixed: #d7e3fd;
+  --color-primary-fixed-dim: #bbc7e1;
+  --color-on-primary-fixed: #101c2f;
+  --color-on-primary-fixed-variant: #3c475c;
+
+  --color-secondary: #775a00;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fece57;
+  --color-on-secondary-container: #735700;
+  --color-secondary-fixed: #ffdf98;
+  --color-secondary-fixed-dim: #eec14b;
+  --color-on-secondary-fixed: #251a00;
+  --color-on-secondary-fixed-variant: #5a4300;
+
+  --color-tertiary: #000000;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #001453;
+  --color-on-tertiary-container: #607cec;
+
+  --color-background: #f9f9ff;
+  --color-on-background: #0d1c32;
+
+  --spacing-spacing-3xs: 0.125rem;
+  --spacing-spacing-2xs: 0.25rem;
+  --spacing-spacing-xs: 0.5rem;
+  --spacing-spacing-sm: 0.75rem;
+  --spacing-spacing-md: 1rem;
+  --spacing-spacing-lg: 1.5rem;
+  --spacing-spacing-xl: 2rem;
+  --spacing-spacing-2xl: 3rem;
+  --spacing-spacing-3xl: 4rem;
+  --spacing-spacing-4xl: 6rem;
+
+  --font-headline-display: "Playfair Display", serif;
+  --font-headline-xl: "Playfair Display", serif;
+  --font-headline-lg: "Playfair Display", serif;
+  --font-headline-md: "Playfair Display", serif;
+  --font-headline-sm: "Playfair Display", serif;
+  --font-subheading-lg: "Plus Jakarta Sans", sans-serif;
+  --font-subheading-md: "Plus Jakarta Sans", sans-serif;
+  --font-body-lg: "Plus Jakarta Sans", sans-serif;
+  --font-body-md: "Plus Jakarta Sans", sans-serif;
+  --font-body-sm: "Plus Jakarta Sans", sans-serif;
+  --font-label-caps: "Plus Jakarta Sans", sans-serif;
+  --font-label-md: "Plus Jakarta Sans", sans-serif;
+  --font-label-sm: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+}
+
+.font-headline-display {
+  font-family: "Playfair Display", serif;
+  font-size: 56px;
+  line-height: 64px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.font-headline-display-mobile {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+
+.font-headline-xl {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+
+.font-headline-xl-mobile {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+
+.font-headline-lg {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.font-headline-md {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+}
+
+.font-headline-sm {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.font-subheading-lg {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+
+.font-subheading-md {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.005em;
+  font-weight: 600;
+}
+
+.font-body-lg {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.font-body-sm {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.font-label-caps {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.font-label-md {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.font-label-sm {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+
