@@ -40,7 +40,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
 
     try {
       const response = await fetch(
-        `${import.meta.env.VITE_API_URL}/api/enquiries`,
+  'https://illuminati-coaching-production.up.railway.app/api/enquiries',
         {
           method: 'POST',
           headers: {
