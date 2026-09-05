@@ -4,29 +4,31 @@ const pool = require("./db");
 
 const app = express();
 
-app.use(cors({
-  origin: [
-    "https://illuminati-coaching.vercel.app"
-  ],
-  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"]
-}));
+// ===============================
+// CORS CONFIGURATION
+// ===============================
+app.use(
+  cors({
+    origin: [
+      "https://illuminati-coaching.vercel.app",
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+  })
+);
 
+// Parse JSON requests
 app.use(express.json());
-
-app.use(cors());
-app.use(express.json());
-
 
 // ===============================
 // HOME / SERVER TEST
 // ===============================
 app.get("/", (req, res) => {
   res.json({
-    message: "ICC Backend is running 🚀"
+    success: true,
+    message: "ICC Backend is running 🚀",
   });
 });
-
 
 // ===============================
 // DATABASE CONNECTION TEST
@@ -38,19 +40,17 @@ app.get("/api/test-db", async (req, res) => {
     res.json({
       success: true,
       message: "PostgreSQL connected successfully 🚀",
-      time: result.rows[0].now
+      time: result.rows[0].now,
     });
-
   } catch (error) {
-    console.error(error);
+    console.error("Database error:", error);
 
     res.status(500).json({
       success: false,
-      message: "Database connection failed"
+      message: "Database connection failed",
     });
   }
 });
-
 
 // ===============================
 // ENQUIRY API
@@ -62,14 +62,14 @@ app.post("/api/enquiries", async (req, res) => {
       phone,
       email,
       course,
-      message
+      message,
     } = req.body;
 
     // Required fields
     if (!name || !phone) {
       return res.status(400).json({
         success: false,
-        message: "Name and phone are required"
+        message: "Name and phone are required",
       });
     }
 
@@ -82,28 +82,26 @@ app.post("/api/enquiries", async (req, res) => {
       [
         name,
         phone,
-        email,
-        course,
-        message
+        email || null,
+        course || null,
+        message || null,
       ]
     );
 
     res.status(201).json({
       success: true,
       message: "Enquiry submitted successfully 🚀",
-      enquiry: result.rows[0]
+      enquiry: result.rows[0],
     });
-
   } catch (error) {
     console.error("Enquiry error:", error);
 
     res.status(500).json({
       success: false,
-      message: "Failed to submit enquiry"
+      message: "Failed to submit enquiry",
     });
   }
 });
-
 
 // ===============================
 // START SERVER
